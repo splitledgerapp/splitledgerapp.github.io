@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://splitledgerapp.github.io/sitemap.xml
